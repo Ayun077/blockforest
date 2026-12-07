@@ -18,8 +18,7 @@
     c.style.left = Math.round((W - w) / 2) + 'px';
     c.style.width = w + 'px';
     c.style.height = h + 'px';
-    // 高分屏手機（DPR 3）像素量暴增，上限鎖 2 倍
-    var d = Math.min(window.devicePixelRatio || 1, 2);
+    var d = Math.min(window.devicePixelRatio || 1, 2);  // 2026-12-07 健檢：高 DPR 手機上限 2 倍
     c.width = Math.round(w * d);
     c.height = Math.round(h * d);
     drawForest(W, H, w < W);
